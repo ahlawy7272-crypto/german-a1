@@ -4,22 +4,34 @@
 
 اللينك بعد النشر: https://ahlawy7272-crypto.github.io/german-a1/
 
+## الدروس
+
+| الدرس | العنوان | الصفحة |
+| --- | --- | --- |
+| 1 | Hallo! Wie geht's? | `lektion-1.html` |
+| 2 | Freunde, Kollegen und ich | `lektion-2.html` |
+| 3 | In Hamburg | `lektion-3.html` |
+| 4 | Guten Appetit! | `lektion-4.html` |
+
+المحتوى مبني على فهرس Netzwerk neu A1.1 الرسمي من Klett (`www.klett-sprachen.de/downloads/21300/netzwerk-neu-a1-probekapitel/pdf`): كل درس فيه Sprachhandlungen و Wortschatz و Grammatik و Aussprache زي ما هي في الفهرس.
+
 ## الملفات
 
 ```
 index.html          صفحة الموقع: كروت الدروس
-lektion-1.html      الدرس الأول كامل
+lektion-1..4.html   الدروس
 assets/style.css    التصميم
 assets/app.js       التنقل بين الأقسام + الأصوات + تصحيح التمارين
 audio/manifest.json كل كلمة ألمانية في الموقع و ملف الصوت بتاعها
 audio/clips.tsv     نفس القائمة، سطر لكل كليب (id ثم النص الألماني)
+audio/clips-new.tsv الكليبات اللي لسه مش مسجلة
 ```
 
 ## إضافة درس جديد
 
-1. انسخ `lektion-1.html` باسم `lektion-2.html` و غيّر المحتوى. الأقسام جوه الصفحة هي `<section class="sec" data-label="...">`، و شريط التنقل تحت بيتولّد منها أوتوماتيك.
-2. في `index.html` خُد كارت «Lektion 2» (اللي مكتوب عليه قريبًا) و شيل منه `class="soon"` و حوّله لـ `<a class="lcard" href="lektion-2.html">`.
-3. مفيش أي حاجة تانية تتعمل. مفيش build و لا ملفات تتولّد.
+1. انسخ أي صفحة درس باسم `lektion-5.html` و غيّر المحتوى. الأقسام جوه الصفحة هي `<section class="sec" data-label="...">`، و شريط التنقل تحت بيتولّد منها أوتوماتيك.
+2. في `index.html` حوّل كارت «Lektion 5» لـ `<a class="lcard" href="lektion-5.html">` و شيل `class="soon"`.
+3. زوّد الكلمات الجديدة في `audio/manifest.json` (نفس طريقة الـ id).
 
 ## الصوت
 
@@ -27,11 +39,12 @@ audio/clips.tsv     نفس القائمة، سطر لكل كليب (id ثم ال
 
 ```json
 {
-  "ready": false,
+  "ready": true,
   "voice": "de-DE",
-  "count": 190,
+  "count": 577,
   "clips": [
-    { "id": "hallo", "text": "Hallo", "file": "audio/hallo.mp3" }
+    { "id": "hallo", "text": "Hallo", "file": "audio/hallo.mp3" },
+    { "id": "der-beruf", "text": "der Beruf", "file": "audio/der-beruf.mp3", "ready": false }
   ]
 }
 ```
@@ -39,9 +52,10 @@ audio/clips.tsv     نفس القائمة، سطر لكل كليب (id ثم ال
 - `id`: اسم الملف بدون امتداد. مكتوب في `audio/clips.tsv` جنب النص الألماني.
 - `text`: النص الألماني زي ما هو في `data-say` بالحرف. ده اللي بيربط الكليب بالكلمة في الصفحة.
 - `file`: مسار الكليب جوه الريبو.
-- `ready`: الكليبات المسجلة (Charon، mp3 mono 24 kHz) موجودة في `audio/` و `ready` = `true`. لو خليتها `false` الصفحة ترجع تنطق بصوت المتصفح الألماني. أول ما تحط الكليبات في `audio/` غيّرها لـ `true` و الصفحة هتشتغل بالكليبات المسجلة، و لو كليب ناقص أو الملف باظ بترجع لصوت المتصفح لوحدها.
+- `ready` (جوه الكليب): لو `false` يبقى الكليب لسه مش مسجل، و الصفحة بتنطق الكلمة دي بصوت المتصفح الألماني. أول ما تحط الملف، شيل الـ `ready` (أو خليها `true`).
+- `ready` (اللي فوق، للمانيفست كله): لو `false` الصفحة بتتجاهل الملفات كلها و تنطق بصوت المتصفح.
 
-عدد الكليبات: 190 (العدد في `count` و في `clips.tsv`)، كلهم موجودين في `audio/` بحجم 2.2 ميجا.
+العدد الحالي: 577 كليب، 190 منهم مسجلين (Charon، mp3 mono 24 kHz) و 387 لسه.
 
 ## ملاحظات
 

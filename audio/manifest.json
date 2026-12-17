@@ -1,8 +1,8 @@
 {
  "ready": true,
  "voice": "de-DE",
- "note": "Put the recorded clip for each entry at its 'file' path, then set ready to true. Until then the page speaks with the browser German voice.",
- "count": 190,
+ "note": "Clips with \"ready\": false are not recorded yet; the page speaks those with the browser German voice. Put the file at its 'file' path and remove the flag (or set it to true).",
+ "count": 577,
  "clips": [
   {
    "id": "hallo",
@@ -953,6 +953,2328 @@
    "id": "wohnen-in",
    "text": "wohnen in",
    "file": "audio/wohnen-in.mp3"
+  },
+  {
+   "id": "das-hobby",
+   "text": "das Hobby",
+   "file": "audio/das-hobby.mp3",
+   "ready": false
+  },
+  {
+   "id": "fussball-spielen",
+   "text": "Fußball spielen",
+   "file": "audio/fussball-spielen.mp3",
+   "ready": false
+  },
+  {
+   "id": "schwimmen",
+   "text": "schwimmen",
+   "file": "audio/schwimmen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ins-kino-gehen",
+   "text": "ins Kino gehen",
+   "file": "audio/ins-kino-gehen.mp3",
+   "ready": false
+  },
+  {
+   "id": "lesen",
+   "text": "lesen",
+   "file": "audio/lesen.mp3",
+   "ready": false
+  },
+  {
+   "id": "musik-hoeren",
+   "text": "Musik hören",
+   "file": "audio/musik-hoeren.mp3",
+   "ready": false
+  },
+  {
+   "id": "sport-machen",
+   "text": "Sport machen",
+   "file": "audio/sport-machen.mp3",
+   "ready": false
+  },
+  {
+   "id": "joggen",
+   "text": "joggen",
+   "file": "audio/joggen.mp3",
+   "ready": false
+  },
+  {
+   "id": "tanzen",
+   "text": "tanzen",
+   "file": "audio/tanzen.mp3",
+   "ready": false
+  },
+  {
+   "id": "kochen",
+   "text": "kochen",
+   "file": "audio/kochen.mp3",
+   "ready": false
+  },
+  {
+   "id": "fahrrad-fahren",
+   "text": "Fahrrad fahren",
+   "file": "audio/fahrrad-fahren.mp3",
+   "ready": false
+  },
+  {
+   "id": "reisen",
+   "text": "reisen",
+   "file": "audio/reisen.mp3",
+   "ready": false
+  },
+  {
+   "id": "was-machst-du-gern",
+   "text": "Was machst du gern?",
+   "file": "audio/was-machst-du-gern.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-spiele-gern-fussball",
+   "text": "Ich spiele gern Fußball.",
+   "file": "audio/ich-spiele-gern-fussball.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-lese-nicht-so-gern",
+   "text": "Ich lese nicht so gern.",
+   "file": "audio/ich-lese-nicht-so-gern.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-schwimme-sehr-gern",
+   "text": "Ich schwimme sehr gern.",
+   "file": "audio/ich-schwimme-sehr-gern.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-montag",
+   "text": "der Montag",
+   "file": "audio/der-montag.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-dienstag",
+   "text": "der Dienstag",
+   "file": "audio/der-dienstag.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-mittwoch",
+   "text": "der Mittwoch",
+   "file": "audio/der-mittwoch.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-donnerstag",
+   "text": "der Donnerstag",
+   "file": "audio/der-donnerstag.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-freitag",
+   "text": "der Freitag",
+   "file": "audio/der-freitag.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-samstag",
+   "text": "der Samstag",
+   "file": "audio/der-samstag.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-sonntag",
+   "text": "der Sonntag",
+   "file": "audio/der-sonntag.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-wochenende",
+   "text": "das Wochenende",
+   "file": "audio/das-wochenende.mp3",
+   "ready": false
+  },
+  {
+   "id": "welcher-tag-ist-heute",
+   "text": "Welcher Tag ist heute?",
+   "file": "audio/welcher-tag-ist-heute.mp3",
+   "ready": false
+  },
+  {
+   "id": "heute-ist-montag",
+   "text": "Heute ist Montag.",
+   "file": "audio/heute-ist-montag.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-montag-habe-ich-keine-zeit",
+   "text": "Am Montag habe ich keine Zeit.",
+   "file": "audio/am-montag-habe-ich-keine-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-wochenende-bin-ich-zu-hause",
+   "text": "Am Wochenende bin ich zu Hause.",
+   "file": "audio/am-wochenende-bin-ich-zu-hause.mp3",
+   "ready": false
+  },
+  {
+   "id": "einundzwanzig",
+   "text": "einundzwanzig",
+   "file": "audio/einundzwanzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "zweiundzwanzig",
+   "text": "zweiundzwanzig",
+   "file": "audio/zweiundzwanzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "dreiundzwanzig",
+   "text": "dreiundzwanzig",
+   "file": "audio/dreiundzwanzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "dreissig",
+   "text": "dreißig",
+   "file": "audio/dreissig.mp3",
+   "ready": false
+  },
+  {
+   "id": "vierzig",
+   "text": "vierzig",
+   "file": "audio/vierzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "fuenfzig",
+   "text": "fünfzig",
+   "file": "audio/fuenfzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "sechzig",
+   "text": "sechzig",
+   "file": "audio/sechzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "siebzig",
+   "text": "siebzig",
+   "file": "audio/siebzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "achtzig",
+   "text": "achtzig",
+   "file": "audio/achtzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "neunzig",
+   "text": "neunzig",
+   "file": "audio/neunzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "hundert",
+   "text": "hundert",
+   "file": "audio/hundert.mp3",
+   "ready": false
+  },
+  {
+   "id": "tausend",
+   "text": "tausend",
+   "file": "audio/tausend.mp3",
+   "ready": false
+  },
+  {
+   "id": "wie-alt-bist-du",
+   "text": "Wie alt bist du?",
+   "file": "audio/wie-alt-bist-du.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-bin-siebenundzwanzig-jahre-alt",
+   "text": "Ich bin siebenundzwanzig Jahre alt.",
+   "file": "audio/ich-bin-siebenundzwanzig-jahre-alt.mp3",
+   "ready": false
+  },
+  {
+   "id": "meine-nummer-ist-0171-34-12-26-69",
+   "text": "Meine Nummer ist 0171 34 12 26 69.",
+   "file": "audio/meine-nummer-ist-0171-34-12-26-69.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-beruf",
+   "text": "der Beruf",
+   "file": "audio/der-beruf.mp3",
+   "ready": false
+  },
+  {
+   "id": "arzt",
+   "text": "Arzt",
+   "file": "audio/arzt.mp3",
+   "ready": false
+  },
+  {
+   "id": "aerztin",
+   "text": "Ärztin",
+   "file": "audio/aerztin.mp3",
+   "ready": false
+  },
+  {
+   "id": "krankenpfleger",
+   "text": "Krankenpfleger",
+   "file": "audio/krankenpfleger.mp3",
+   "ready": false
+  },
+  {
+   "id": "krankenschwester",
+   "text": "Krankenschwester",
+   "file": "audio/krankenschwester.mp3",
+   "ready": false
+  },
+  {
+   "id": "lehrer",
+   "text": "Lehrer",
+   "file": "audio/lehrer.mp3",
+   "ready": false
+  },
+  {
+   "id": "ingenieur",
+   "text": "Ingenieur",
+   "file": "audio/ingenieur.mp3",
+   "ready": false
+  },
+  {
+   "id": "ingenieurin",
+   "text": "Ingenieurin",
+   "file": "audio/ingenieurin.mp3",
+   "ready": false
+  },
+  {
+   "id": "student",
+   "text": "Student",
+   "file": "audio/student.mp3",
+   "ready": false
+  },
+  {
+   "id": "studentin",
+   "text": "Studentin",
+   "file": "audio/studentin.mp3",
+   "ready": false
+  },
+  {
+   "id": "verkaeufer",
+   "text": "Verkäufer",
+   "file": "audio/verkaeufer.mp3",
+   "ready": false
+  },
+  {
+   "id": "verkaeuferin",
+   "text": "Verkäuferin",
+   "file": "audio/verkaeuferin.mp3",
+   "ready": false
+  },
+  {
+   "id": "koch",
+   "text": "Koch",
+   "file": "audio/koch.mp3",
+   "ready": false
+  },
+  {
+   "id": "koechin",
+   "text": "Köchin",
+   "file": "audio/koechin.mp3",
+   "ready": false
+  },
+  {
+   "id": "kellner",
+   "text": "Kellner",
+   "file": "audio/kellner.mp3",
+   "ready": false
+  },
+  {
+   "id": "kellnerin",
+   "text": "Kellnerin",
+   "file": "audio/kellnerin.mp3",
+   "ready": false
+  },
+  {
+   "id": "polizist",
+   "text": "Polizist",
+   "file": "audio/polizist.mp3",
+   "ready": false
+  },
+  {
+   "id": "polizistin",
+   "text": "Polizistin",
+   "file": "audio/polizistin.mp3",
+   "ready": false
+  },
+  {
+   "id": "was-bist-du-von-beruf",
+   "text": "Was bist du von Beruf?",
+   "file": "audio/was-bist-du-von-beruf.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-bin-krankenpfleger",
+   "text": "Ich bin Krankenpfleger.",
+   "file": "audio/ich-bin-krankenpfleger.mp3",
+   "ready": false
+  },
+  {
+   "id": "wo-arbeitest-du",
+   "text": "Wo arbeitest du?",
+   "file": "audio/wo-arbeitest-du.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-arbeite-im-krankenhaus",
+   "text": "Ich arbeite im Krankenhaus.",
+   "file": "audio/ich-arbeite-im-krankenhaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-arbeite-oft-nachts",
+   "text": "Ich arbeite oft nachts.",
+   "file": "audio/ich-arbeite-oft-nachts.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-studiere-medizin",
+   "text": "Ich studiere Medizin.",
+   "file": "audio/ich-studiere-medizin.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-name",
+   "text": "der Name",
+   "file": "audio/der-name.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-vorname",
+   "text": "der Vorname",
+   "file": "audio/der-vorname.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-alter",
+   "text": "das Alter",
+   "file": "audio/das-alter.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-adresse",
+   "text": "die Adresse",
+   "file": "audio/die-adresse.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-telefonnummer",
+   "text": "die Telefonnummer",
+   "file": "audio/die-telefonnummer.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-e-mail-adresse",
+   "text": "die E-Mail-Adresse",
+   "file": "audio/die-e-mail-adresse.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-unterschrift",
+   "text": "die Unterschrift",
+   "file": "audio/die-unterschrift.mp3",
+   "ready": false
+  },
+  {
+   "id": "bitte-ausfuellen",
+   "text": "Bitte ausfüllen.",
+   "file": "audio/bitte-ausfuellen.mp3",
+   "ready": false
+  },
+  {
+   "id": "hast-du-am-montag-zeit",
+   "text": "Hast du am Montag Zeit?",
+   "file": "audio/hast-du-am-montag-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "ja-ich-habe-zeit",
+   "text": "Ja, ich habe Zeit.",
+   "file": "audio/ja-ich-habe-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "nein-ich-habe-keine-zeit",
+   "text": "Nein, ich habe keine Zeit.",
+   "file": "audio/nein-ich-habe-keine-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "hast-du-lust",
+   "text": "Hast du Lust?",
+   "file": "audio/hast-du-lust.mp3",
+   "ready": false
+  },
+  {
+   "id": "gehen-wir-zusammen-schwimmen",
+   "text": "Gehen wir zusammen schwimmen?",
+   "file": "audio/gehen-wir-zusammen-schwimmen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ja-gern",
+   "text": "Ja, gern!",
+   "file": "audio/ja-gern.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-passt",
+   "text": "Das passt.",
+   "file": "audio/das-passt.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-geht-leider-nicht",
+   "text": "Das geht leider nicht.",
+   "file": "audio/das-geht-leider-nicht.mp3",
+   "ready": false
+  },
+  {
+   "id": "um-wie-viel-uhr",
+   "text": "Um wie viel Uhr?",
+   "file": "audio/um-wie-viel-uhr.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-abend-nach-der-arbeit",
+   "text": "Am Abend, nach der Arbeit.",
+   "file": "audio/am-abend-nach-der-arbeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-fahre",
+   "text": "ich fahre",
+   "file": "audio/ich-fahre.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-faehrst",
+   "text": "du fährst",
+   "file": "audio/du-faehrst.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-faehrt",
+   "text": "er fährt",
+   "file": "audio/er-faehrt.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-fahren",
+   "text": "wir fahren",
+   "file": "audio/wir-fahren.mp3",
+   "ready": false
+  },
+  {
+   "id": "ihr-fahrt",
+   "text": "ihr fahrt",
+   "file": "audio/ihr-fahrt.mp3",
+   "ready": false
+  },
+  {
+   "id": "sie-fahren",
+   "text": "sie fahren",
+   "file": "audio/sie-fahren.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-lese",
+   "text": "ich lese",
+   "file": "audio/ich-lese.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-liest",
+   "text": "du liest",
+   "file": "audio/du-liest.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-liest",
+   "text": "er liest",
+   "file": "audio/er-liest.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-lesen",
+   "text": "wir lesen",
+   "file": "audio/wir-lesen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ihr-lest",
+   "text": "ihr lest",
+   "file": "audio/ihr-lest.mp3",
+   "ready": false
+  },
+  {
+   "id": "sie-lesen",
+   "text": "sie lesen",
+   "file": "audio/sie-lesen.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-isst",
+   "text": "du isst",
+   "file": "audio/du-isst.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-schlaefst",
+   "text": "du schläfst",
+   "file": "audio/du-schlaefst.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-triffst",
+   "text": "du triffst",
+   "file": "audio/du-triffst.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-nimmst",
+   "text": "du nimmst",
+   "file": "audio/du-nimmst.mp3",
+   "ready": false
+  },
+  {
+   "id": "spielst-du-gern-fussball",
+   "text": "Spielst du gern Fußball?",
+   "file": "audio/spielst-du-gern-fussball.mp3",
+   "ready": false
+  },
+  {
+   "id": "hast-du-zeit",
+   "text": "Hast du Zeit?",
+   "file": "audio/hast-du-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "kommst-du-aus-muenchen",
+   "text": "Kommst du aus München?",
+   "file": "audio/kommst-du-aus-muenchen.mp3",
+   "ready": false
+  },
+  {
+   "id": "arbeitest-du-am-samstag",
+   "text": "Arbeitest du am Samstag?",
+   "file": "audio/arbeitest-du-am-samstag.mp3",
+   "ready": false
+  },
+  {
+   "id": "ja-ich-spiele-gern-fussball",
+   "text": "Ja, ich spiele gern Fußball.",
+   "file": "audio/ja-ich-spiele-gern-fussball.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-tag-die-tage",
+   "text": "der Tag, die Tage",
+   "file": "audio/der-tag-die-tage.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-buch-die-buecher",
+   "text": "das Buch, die Bücher",
+   "file": "audio/das-buch-die-buecher.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-woche-die-wochen",
+   "text": "die Woche, die Wochen",
+   "file": "audio/die-woche-die-wochen.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-hobby-die-hobbys",
+   "text": "das Hobby, die Hobbys",
+   "file": "audio/das-hobby-die-hobbys.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-vater-die-vaeter",
+   "text": "der Vater, die Väter",
+   "file": "audio/der-vater-die-vaeter.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-lehrer-die-lehrer",
+   "text": "der Lehrer, die Lehrer",
+   "file": "audio/der-lehrer-die-lehrer.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-zimmer-die-zimmer",
+   "text": "das Zimmer, die Zimmer",
+   "file": "audio/das-zimmer-die-zimmer.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-habe",
+   "text": "ich habe",
+   "file": "audio/ich-habe.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-hast",
+   "text": "du hast",
+   "file": "audio/du-hast.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-hat",
+   "text": "er hat",
+   "file": "audio/er-hat.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-haben",
+   "text": "wir haben",
+   "file": "audio/wir-haben.mp3",
+   "ready": false
+  },
+  {
+   "id": "ihr-habt",
+   "text": "ihr habt",
+   "file": "audio/ihr-habt.mp3",
+   "ready": false
+  },
+  {
+   "id": "sie-haben",
+   "text": "sie haben",
+   "file": "audio/sie-haben.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-habe-am-freitag-frei",
+   "text": "Ich habe am Freitag frei.",
+   "file": "audio/ich-habe-am-freitag-frei.mp3",
+   "ready": false
+  },
+  {
+   "id": "hast-du-geschwister",
+   "text": "Hast du Geschwister?",
+   "file": "audio/hast-du-geschwister.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-ist-lehrer",
+   "text": "Er ist Lehrer.",
+   "file": "audio/er-ist-lehrer.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-sind-im-kino",
+   "text": "Wir sind im Kino.",
+   "file": "audio/wir-sind-im-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "hallo-ich-heisse-karim-und-ich-bin-27-jahre-alt",
+   "text": "Hallo! Ich heiße Karim und ich bin 27 Jahre alt.",
+   "file": "audio/hallo-ich-heisse-karim-und-ich-bin-27-jahre-alt.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-bin-krankenpfleger-und-arbeite-im-krankenhaus",
+   "text": "Ich bin Krankenpfleger und arbeite im Krankenhaus.",
+   "file": "audio/ich-bin-krankenpfleger-und-arbeite-im-krankenhaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-wochenende-habe-ich-frei",
+   "text": "Am Wochenende habe ich frei.",
+   "file": "audio/am-wochenende-habe-ich-frei.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-spiele-gern-fussball-und-ich-lese-viel",
+   "text": "Ich spiele gern Fußball und ich lese viel.",
+   "file": "audio/ich-spiele-gern-fussball-und-ich-lese-viel.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-samstag-treffe-ich-freunde",
+   "text": "Am Samstag treffe ich Freunde.",
+   "file": "audio/am-samstag-treffe-ich-freunde.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-kochen-zusammen-und-gehen-ins-kino",
+   "text": "Wir kochen zusammen und gehen ins Kino.",
+   "file": "audio/wir-kochen-zusammen-und-gehen-ins-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "hast-du-am-sonntag-zeit-komm-doch-mit",
+   "text": "Hast du am Sonntag Zeit? Komm doch mit!",
+   "file": "audio/hast-du-am-sonntag-zeit-komm-doch-mit.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-wochenende",
+   "text": "Am Wochenende",
+   "file": "audio/am-wochenende.mp3",
+   "ready": false
+  },
+  {
+   "id": "gern",
+   "text": "gern",
+   "file": "audio/gern.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-zeit",
+   "text": "die Zeit",
+   "file": "audio/die-zeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-wochenende-2",
+   "text": "am Wochenende",
+   "file": "audio/am-wochenende-2.mp3",
+   "ready": false
+  },
+  {
+   "id": "fahren",
+   "text": "fahren",
+   "file": "audio/fahren.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-bahnhof",
+   "text": "der Bahnhof",
+   "file": "audio/der-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-flughafen",
+   "text": "der Flughafen",
+   "file": "audio/der-flughafen.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-kirche",
+   "text": "die Kirche",
+   "file": "audio/die-kirche.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-museum",
+   "text": "das Museum",
+   "file": "audio/das-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-theater",
+   "text": "das Theater",
+   "file": "audio/das-theater.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-kino",
+   "text": "das Kino",
+   "file": "audio/das-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-schule",
+   "text": "die Schule",
+   "file": "audio/die-schule.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-universitaet",
+   "text": "die Universität",
+   "file": "audio/die-universitaet.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-krankenhaus",
+   "text": "das Krankenhaus",
+   "file": "audio/das-krankenhaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-park",
+   "text": "der Park",
+   "file": "audio/der-park.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-markt",
+   "text": "der Markt",
+   "file": "audio/der-markt.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-apotheke",
+   "text": "die Apotheke",
+   "file": "audio/die-apotheke.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-bank",
+   "text": "die Bank",
+   "file": "audio/die-bank.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-hotel",
+   "text": "das Hotel",
+   "file": "audio/das-hotel.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-restaurant",
+   "text": "das Restaurant",
+   "file": "audio/das-restaurant.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-schwimmbad",
+   "text": "das Schwimmbad",
+   "file": "audio/das-schwimmbad.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-zoo",
+   "text": "der Zoo",
+   "file": "audio/der-zoo.mp3",
+   "ready": false
+  },
+  {
+   "id": "entschuldigung-wo-ist-der-bahnhof",
+   "text": "Entschuldigung, wo ist der Bahnhof?",
+   "file": "audio/entschuldigung-wo-ist-der-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "wo-ist-die-toilette",
+   "text": "Wo ist die Toilette?",
+   "file": "audio/wo-ist-die-toilette.mp3",
+   "ready": false
+  },
+  {
+   "id": "gibt-es-hier-ein-kino",
+   "text": "Gibt es hier ein Kino?",
+   "file": "audio/gibt-es-hier-ein-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "ja-es-gibt-ein-kino",
+   "text": "Ja, es gibt ein Kino.",
+   "file": "audio/ja-es-gibt-ein-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "nein-es-gibt-kein-kino",
+   "text": "Nein, es gibt kein Kino.",
+   "file": "audio/nein-es-gibt-kein-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "ist-das-weit",
+   "text": "Ist das weit?",
+   "file": "audio/ist-das-weit.mp3",
+   "ready": false
+  },
+  {
+   "id": "nein-es-ist-nicht-weit",
+   "text": "Nein, es ist nicht weit.",
+   "file": "audio/nein-es-ist-nicht-weit.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-museum-ist-hier",
+   "text": "Das Museum ist hier.",
+   "file": "audio/das-museum-ist-hier.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-apotheke-ist-dort",
+   "text": "Die Apotheke ist dort.",
+   "file": "audio/die-apotheke-ist-dort.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-hotel-ist-neben-der-bank",
+   "text": "Das Hotel ist neben der Bank.",
+   "file": "audio/das-hotel-ist-neben-der-bank.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-park-ist-in-der-naehe",
+   "text": "Der Park ist in der Nähe.",
+   "file": "audio/der-park-ist-in-der-naehe.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-bus",
+   "text": "der Bus",
+   "file": "audio/der-bus.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-u-bahn",
+   "text": "die U-Bahn",
+   "file": "audio/die-u-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-s-bahn",
+   "text": "die S-Bahn",
+   "file": "audio/die-s-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-zug",
+   "text": "der Zug",
+   "file": "audio/der-zug.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-fahrrad",
+   "text": "das Fahrrad",
+   "file": "audio/das-fahrrad.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-auto",
+   "text": "das Auto",
+   "file": "audio/das-auto.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-taxi",
+   "text": "das Taxi",
+   "file": "audio/das-taxi.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-flugzeug",
+   "text": "das Flugzeug",
+   "file": "audio/das-flugzeug.mp3",
+   "ready": false
+  },
+  {
+   "id": "zu-fuss-gehen",
+   "text": "zu Fuß gehen",
+   "file": "audio/zu-fuss-gehen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-fahre-mit-dem-bus",
+   "text": "Ich fahre mit dem Bus.",
+   "file": "audio/ich-fahre-mit-dem-bus.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-fahre-mit-der-u-bahn",
+   "text": "Ich fahre mit der U-Bahn.",
+   "file": "audio/ich-fahre-mit-der-u-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-gehe-zu-fuss",
+   "text": "Ich gehe zu Fuß.",
+   "file": "audio/ich-gehe-zu-fuss.mp3",
+   "ready": false
+  },
+  {
+   "id": "wo-ist-die-bushaltestelle",
+   "text": "Wo ist die Bushaltestelle?",
+   "file": "audio/wo-ist-die-bushaltestelle.mp3",
+   "ready": false
+  },
+  {
+   "id": "entschuldigung-wie-komme-ich-zum-bahnhof",
+   "text": "Entschuldigung, wie komme ich zum Bahnhof?",
+   "file": "audio/entschuldigung-wie-komme-ich-zum-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "wo-ist-der-weg-zum-museum",
+   "text": "Wo ist der Weg zum Museum?",
+   "file": "audio/wo-ist-der-weg-zum-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "gehen-sie-geradeaus",
+   "text": "Gehen Sie geradeaus.",
+   "file": "audio/gehen-sie-geradeaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "gehen-sie-nach-links",
+   "text": "Gehen Sie nach links.",
+   "file": "audio/gehen-sie-nach-links.mp3",
+   "ready": false
+  },
+  {
+   "id": "gehen-sie-nach-rechts",
+   "text": "Gehen Sie nach rechts.",
+   "file": "audio/gehen-sie-nach-rechts.mp3",
+   "ready": false
+  },
+  {
+   "id": "gehen-sie-bis-zum-markt",
+   "text": "Gehen Sie bis zum Markt.",
+   "file": "audio/gehen-sie-bis-zum-markt.mp3",
+   "ready": false
+  },
+  {
+   "id": "nehmen-sie-die-u-bahn",
+   "text": "Nehmen Sie die U-Bahn.",
+   "file": "audio/nehmen-sie-die-u-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "es-ist-fuenf-minuten-zu-fuss",
+   "text": "Es ist fünf Minuten zu Fuß.",
+   "file": "audio/es-ist-fuenf-minuten-zu-fuss.mp3",
+   "ready": false
+  },
+  {
+   "id": "nehmen-sie-ein-taxi",
+   "text": "Nehmen Sie ein Taxi.",
+   "file": "audio/nehmen-sie-ein-taxi.mp3",
+   "ready": false
+  },
+  {
+   "id": "fahren-sie-mit-der-u-bahn",
+   "text": "Fahren Sie mit der U-Bahn.",
+   "file": "audio/fahren-sie-mit-der-u-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "kommen-sie-bitte-hier",
+   "text": "Kommen Sie bitte hier.",
+   "file": "audio/kommen-sie-bitte-hier.mp3",
+   "ready": false
+  },
+  {
+   "id": "warten-sie-bitte",
+   "text": "Warten Sie bitte.",
+   "file": "audio/warten-sie-bitte.mp3",
+   "ready": false
+  },
+  {
+   "id": "sprechen-sie-bitte-langsam",
+   "text": "Sprechen Sie bitte langsam.",
+   "file": "audio/sprechen-sie-bitte-langsam.mp3",
+   "ready": false
+  },
+  {
+   "id": "ein-bahnhof",
+   "text": "ein Bahnhof",
+   "file": "audio/ein-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "ein-museum",
+   "text": "ein Museum",
+   "file": "audio/ein-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "eine-kirche",
+   "text": "eine Kirche",
+   "file": "audio/eine-kirche.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-ein-bahnhof",
+   "text": "Das ist ein Bahnhof.",
+   "file": "audio/das-ist-ein-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-eine-schule",
+   "text": "Das ist eine Schule.",
+   "file": "audio/das-ist-eine-schule.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-ein-museum",
+   "text": "Das ist ein Museum.",
+   "file": "audio/das-ist-ein-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "hier-ist-ein-kino",
+   "text": "Hier ist ein Kino.",
+   "file": "audio/hier-ist-ein-kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "kein-bahnhof",
+   "text": "kein Bahnhof",
+   "file": "audio/kein-bahnhof.mp3",
+   "ready": false
+  },
+  {
+   "id": "kein-museum",
+   "text": "kein Museum",
+   "file": "audio/kein-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "keine-kirche",
+   "text": "keine Kirche",
+   "file": "audio/keine-kirche.mp3",
+   "ready": false
+  },
+  {
+   "id": "keine-kinos",
+   "text": "keine Kinos",
+   "file": "audio/keine-kinos.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-kein-bahnhof-das-ist-ein-museum",
+   "text": "Das ist kein Bahnhof, das ist ein Museum.",
+   "file": "audio/das-ist-kein-bahnhof-das-ist-ein-museum.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-keine-bank",
+   "text": "Das ist keine Bank.",
+   "file": "audio/das-ist-keine-bank.mp3",
+   "ready": false
+  },
+  {
+   "id": "es-gibt-hier-keine-apotheke",
+   "text": "Es gibt hier keine Apotheke.",
+   "file": "audio/es-gibt-hier-keine-apotheke.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-habe-kein-auto",
+   "text": "Ich habe kein Auto.",
+   "file": "audio/ich-habe-kein-auto.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-park-ist-gross",
+   "text": "Der Park ist groß.",
+   "file": "audio/der-park-ist-gross.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-museum-ist-interessant",
+   "text": "Das Museum ist interessant.",
+   "file": "audio/das-museum-ist-interessant.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-stadt-ist-schoen",
+   "text": "Die Stadt ist schön.",
+   "file": "audio/die-stadt-ist-schoen.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-hotel-ist-teuer",
+   "text": "Das Hotel ist teuer.",
+   "file": "audio/das-hotel-ist-teuer.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-kirche-ist-alt",
+   "text": "Die Kirche ist alt.",
+   "file": "audio/die-kirche-ist-alt.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-bahnhof-ist-neu",
+   "text": "Der Bahnhof ist neu.",
+   "file": "audio/der-bahnhof-ist-neu.mp3",
+   "ready": false
+  },
+  {
+   "id": "klein",
+   "text": "klein",
+   "file": "audio/klein.mp3",
+   "ready": false
+  },
+  {
+   "id": "alt",
+   "text": "alt",
+   "file": "audio/alt.mp3",
+   "ready": false
+  },
+  {
+   "id": "neu",
+   "text": "neu",
+   "file": "audio/neu.mp3",
+   "ready": false
+  },
+  {
+   "id": "teuer",
+   "text": "teuer",
+   "file": "audio/teuer.mp3",
+   "ready": false
+  },
+  {
+   "id": "billig",
+   "text": "billig",
+   "file": "audio/billig.mp3",
+   "ready": false
+  },
+  {
+   "id": "ruhig",
+   "text": "ruhig",
+   "file": "audio/ruhig.mp3",
+   "ready": false
+  },
+  {
+   "id": "laut",
+   "text": "laut",
+   "file": "audio/laut.mp3",
+   "ready": false
+  },
+  {
+   "id": "weit",
+   "text": "weit",
+   "file": "audio/weit.mp3",
+   "ready": false
+  },
+  {
+   "id": "januar",
+   "text": "Januar",
+   "file": "audio/januar.mp3",
+   "ready": false
+  },
+  {
+   "id": "februar",
+   "text": "Februar",
+   "file": "audio/februar.mp3",
+   "ready": false
+  },
+  {
+   "id": "maerz",
+   "text": "März",
+   "file": "audio/maerz.mp3",
+   "ready": false
+  },
+  {
+   "id": "april",
+   "text": "April",
+   "file": "audio/april.mp3",
+   "ready": false
+  },
+  {
+   "id": "mai",
+   "text": "Mai",
+   "file": "audio/mai.mp3",
+   "ready": false
+  },
+  {
+   "id": "juni",
+   "text": "Juni",
+   "file": "audio/juni.mp3",
+   "ready": false
+  },
+  {
+   "id": "juli",
+   "text": "Juli",
+   "file": "audio/juli.mp3",
+   "ready": false
+  },
+  {
+   "id": "august",
+   "text": "August",
+   "file": "audio/august.mp3",
+   "ready": false
+  },
+  {
+   "id": "september",
+   "text": "September",
+   "file": "audio/september.mp3",
+   "ready": false
+  },
+  {
+   "id": "oktober",
+   "text": "Oktober",
+   "file": "audio/oktober.mp3",
+   "ready": false
+  },
+  {
+   "id": "november",
+   "text": "November",
+   "file": "audio/november.mp3",
+   "ready": false
+  },
+  {
+   "id": "dezember",
+   "text": "Dezember",
+   "file": "audio/dezember.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-fruehling",
+   "text": "der Frühling",
+   "file": "audio/der-fruehling.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-sommer",
+   "text": "der Sommer",
+   "file": "audio/der-sommer.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-herbst",
+   "text": "der Herbst",
+   "file": "audio/der-herbst.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-winter",
+   "text": "der Winter",
+   "file": "audio/der-winter.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-sommer-ist-es-heiss",
+   "text": "Im Sommer ist es heiß.",
+   "file": "audio/im-sommer-ist-es-heiss.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-winter-ist-es-kalt",
+   "text": "Im Winter ist es kalt.",
+   "file": "audio/im-winter-ist-es-kalt.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-fruehling-ist-es-warm",
+   "text": "Im Frühling ist es warm.",
+   "file": "audio/im-fruehling-ist-es-warm.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-januar-ist-es-sehr-kalt",
+   "text": "Im Januar ist es sehr kalt.",
+   "file": "audio/im-januar-ist-es-sehr-kalt.mp3",
+   "ready": false
+  },
+  {
+   "id": "kommen",
+   "text": "kommen",
+   "file": "audio/kommen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ist",
+   "text": "ist",
+   "file": "audio/ist.mp3",
+   "ready": false
+  },
+  {
+   "id": "mann",
+   "text": "Mann",
+   "file": "audio/mann.mp3",
+   "ready": false
+  },
+  {
+   "id": "bett",
+   "text": "Bett",
+   "file": "audio/bett.mp3",
+   "ready": false
+  },
+  {
+   "id": "staat",
+   "text": "Staat",
+   "file": "audio/staat.mp3",
+   "ready": false
+  },
+  {
+   "id": "sohn",
+   "text": "Sohn",
+   "file": "audio/sohn.mp3",
+   "ready": false
+  },
+  {
+   "id": "kino",
+   "text": "Kino",
+   "file": "audio/kino.mp3",
+   "ready": false
+  },
+  {
+   "id": "jahr",
+   "text": "Jahr",
+   "file": "audio/jahr.mp3",
+   "ready": false
+  },
+  {
+   "id": "boot",
+   "text": "Boot",
+   "file": "audio/boot.mp3",
+   "ready": false
+  },
+  {
+   "id": "hamburg-ist-eine-grosse-stadt-im-norden-von-deutschland",
+   "text": "Hamburg ist eine große Stadt im Norden von Deutschland.",
+   "file": "audio/hamburg-ist-eine-grosse-stadt-im-norden-von-deutschland.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-stadt-liegt-an-der-elbe",
+   "text": "Die Stadt liegt an der Elbe.",
+   "file": "audio/die-stadt-liegt-an-der-elbe.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-hafen-ist-sehr-bekannt",
+   "text": "Der Hafen ist sehr bekannt.",
+   "file": "audio/der-hafen-ist-sehr-bekannt.mp3",
+   "ready": false
+  },
+  {
+   "id": "es-gibt-viele-museen-theater-und-parks",
+   "text": "Es gibt viele Museen, Theater und Parks.",
+   "file": "audio/es-gibt-viele-museen-theater-und-parks.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-sommer-kommen-viele-touristen",
+   "text": "Im Sommer kommen viele Touristen.",
+   "file": "audio/im-sommer-kommen-viele-touristen.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-kirche-ist-alt-aber-das-museum-ist-neu",
+   "text": "Die Kirche ist alt, aber das Museum ist neu.",
+   "file": "audio/die-kirche-ist-alt-aber-das-museum-ist-neu.mp3",
+   "ready": false
+  },
+  {
+   "id": "vom-bahnhof-bis-zum-hafen-sind-es-zehn-minuten-mit-der-u-bahn",
+   "text": "Vom Bahnhof bis zum Hafen sind es zehn Minuten mit der U-Bahn.",
+   "file": "audio/vom-bahnhof-bis-zum-hafen-sind-es-zehn-minuten-mit-der-u-bahn.mp3",
+   "ready": false
+  },
+  {
+   "id": "mein-hotel-ist-klein-aber-schoen",
+   "text": "Mein Hotel ist klein, aber schön.",
+   "file": "audio/mein-hotel-ist-klein-aber-schoen.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-samstag-machen-wir-eine-stadttour",
+   "text": "Am Samstag machen wir eine Stadttour.",
+   "file": "audio/am-samstag-machen-wir-eine-stadttour.mp3",
+   "ready": false
+  },
+  {
+   "id": "es-gibt",
+   "text": "es gibt",
+   "file": "audio/es-gibt.mp3",
+   "ready": false
+  },
+  {
+   "id": "mit-dem-bus",
+   "text": "mit dem Bus",
+   "file": "audio/mit-dem-bus.mp3",
+   "ready": false
+  },
+  {
+   "id": "geradeaus",
+   "text": "geradeaus",
+   "file": "audio/geradeaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "im-sommer",
+   "text": "im Sommer",
+   "file": "audio/im-sommer.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-fruehstueck",
+   "text": "das Frühstück",
+   "file": "audio/das-fruehstueck.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-mittagessen",
+   "text": "das Mittagessen",
+   "file": "audio/das-mittagessen.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-abendessen",
+   "text": "das Abendessen",
+   "file": "audio/das-abendessen.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-mahlzeit",
+   "text": "die Mahlzeit",
+   "file": "audio/die-mahlzeit.mp3",
+   "ready": false
+  },
+  {
+   "id": "was-isst-du-zum-fruehstueck",
+   "text": "Was isst du zum Frühstück?",
+   "file": "audio/was-isst-du-zum-fruehstueck.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-esse-brot-mit-kaese",
+   "text": "Ich esse Brot mit Käse.",
+   "file": "audio/ich-esse-brot-mit-kaese.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-habe-hunger",
+   "text": "Ich habe Hunger.",
+   "file": "audio/ich-habe-hunger.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-habe-durst",
+   "text": "Ich habe Durst.",
+   "file": "audio/ich-habe-durst.mp3",
+   "ready": false
+  },
+  {
+   "id": "guten-appetit",
+   "text": "Guten Appetit!",
+   "file": "audio/guten-appetit.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-brot",
+   "text": "das Brot",
+   "file": "audio/das-brot.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-broetchen",
+   "text": "das Brötchen",
+   "file": "audio/das-broetchen.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-kaese",
+   "text": "der Käse",
+   "file": "audio/der-kaese.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-butter",
+   "text": "die Butter",
+   "file": "audio/die-butter.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ei",
+   "text": "das Ei",
+   "file": "audio/das-ei.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-mehl",
+   "text": "das Mehl",
+   "file": "audio/das-mehl.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-zucker",
+   "text": "der Zucker",
+   "file": "audio/der-zucker.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-apfel",
+   "text": "der Apfel",
+   "file": "audio/der-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-tomate",
+   "text": "die Tomate",
+   "file": "audio/die-tomate.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-gurke",
+   "text": "die Gurke",
+   "file": "audio/die-gurke.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-schinken",
+   "text": "der Schinken",
+   "file": "audio/der-schinken.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-fleisch",
+   "text": "das Fleisch",
+   "file": "audio/das-fleisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-fisch",
+   "text": "der Fisch",
+   "file": "audio/der-fisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-reis",
+   "text": "der Reis",
+   "file": "audio/der-reis.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-nudeln",
+   "text": "die Nudeln",
+   "file": "audio/die-nudeln.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-kuchen",
+   "text": "der Kuchen",
+   "file": "audio/der-kuchen.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-sahne",
+   "text": "die Sahne",
+   "file": "audio/die-sahne.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-wasser",
+   "text": "das Wasser",
+   "file": "audio/das-wasser.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-kaffee",
+   "text": "der Kaffee",
+   "file": "audio/der-kaffee.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-tee",
+   "text": "der Tee",
+   "file": "audio/der-tee.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-milch",
+   "text": "die Milch",
+   "file": "audio/die-milch.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-saft",
+   "text": "der Saft",
+   "file": "audio/der-saft.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-orangensaft",
+   "text": "der Orangensaft",
+   "file": "audio/der-orangensaft.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-cola",
+   "text": "die Cola",
+   "file": "audio/die-cola.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-bier",
+   "text": "das Bier",
+   "file": "audio/das-bier.mp3",
+   "ready": false
+  },
+  {
+   "id": "ein-glas",
+   "text": "ein Glas",
+   "file": "audio/ein-glas.mp3",
+   "ready": false
+  },
+  {
+   "id": "eine-tasse",
+   "text": "eine Tasse",
+   "file": "audio/eine-tasse.mp3",
+   "ready": false
+  },
+  {
+   "id": "eine-flasche",
+   "text": "eine Flasche",
+   "file": "audio/eine-flasche.mp3",
+   "ready": false
+  },
+  {
+   "id": "ein-kilo",
+   "text": "ein Kilo",
+   "file": "audio/ein-kilo.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-supermarkt",
+   "text": "der Supermarkt",
+   "file": "audio/der-supermarkt.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-baeckerei",
+   "text": "die Bäckerei",
+   "file": "audio/die-baeckerei.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-metzgerei",
+   "text": "die Metzgerei",
+   "file": "audio/die-metzgerei.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-kiosk",
+   "text": "der Kiosk",
+   "file": "audio/der-kiosk.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-kaufhaus",
+   "text": "das Kaufhaus",
+   "file": "audio/das-kaufhaus.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-brot-in-der-baeckerei",
+   "text": "Ich kaufe Brot in der Bäckerei.",
+   "file": "audio/ich-kaufe-brot-in-der-baeckerei.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-fleisch-in-der-metzgerei",
+   "text": "Ich kaufe Fleisch in der Metzgerei.",
+   "file": "audio/ich-kaufe-fleisch-in-der-metzgerei.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-milch-im-supermarkt",
+   "text": "Ich kaufe Milch im Supermarkt.",
+   "file": "audio/ich-kaufe-milch-im-supermarkt.mp3",
+   "ready": false
+  },
+  {
+   "id": "den-apfel",
+   "text": "den Apfel",
+   "file": "audio/den-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-eier",
+   "text": "die Eier",
+   "file": "audio/die-eier.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-den-apfel",
+   "text": "Ich kaufe den Apfel.",
+   "file": "audio/ich-kaufe-den-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-nehme-den-kaese",
+   "text": "Ich nehme den Käse.",
+   "file": "audio/ich-nehme-den-kaese.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-esse-die-tomate",
+   "text": "Ich esse die Tomate.",
+   "file": "audio/ich-esse-die-tomate.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-trinke-das-wasser",
+   "text": "Ich trinke das Wasser.",
+   "file": "audio/ich-trinke-das-wasser.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-brauche-die-eier",
+   "text": "Ich brauche die Eier.",
+   "file": "audio/ich-brauche-die-eier.mp3",
+   "ready": false
+  },
+  {
+   "id": "einen-apfel",
+   "text": "einen Apfel",
+   "file": "audio/einen-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "eine-tomate",
+   "text": "eine Tomate",
+   "file": "audio/eine-tomate.mp3",
+   "ready": false
+  },
+  {
+   "id": "ein-brot",
+   "text": "ein Brot",
+   "file": "audio/ein-brot.mp3",
+   "ready": false
+  },
+  {
+   "id": "keinen-apfel",
+   "text": "keinen Apfel",
+   "file": "audio/keinen-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "keine-milch",
+   "text": "keine Milch",
+   "file": "audio/keine-milch.mp3",
+   "ready": false
+  },
+  {
+   "id": "kein-fleisch",
+   "text": "kein Fleisch",
+   "file": "audio/kein-fleisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-einen-apfel",
+   "text": "Ich kaufe einen Apfel.",
+   "file": "audio/ich-kaufe-einen-apfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-moechte-einen-kaffee",
+   "text": "Ich möchte einen Kaffee.",
+   "file": "audio/ich-moechte-einen-kaffee.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-brauche-keinen-zucker",
+   "text": "Ich brauche keinen Zucker.",
+   "file": "audio/ich-brauche-keinen-zucker.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-esse-kein-fleisch",
+   "text": "Ich esse kein Fleisch.",
+   "file": "audio/ich-esse-kein-fleisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-haben-keine-milch",
+   "text": "Wir haben keine Milch.",
+   "file": "audio/wir-haben-keine-milch.mp3",
+   "ready": false
+  },
+  {
+   "id": "kaufen",
+   "text": "kaufen",
+   "file": "audio/kaufen.mp3",
+   "ready": false
+  },
+  {
+   "id": "brauchen",
+   "text": "brauchen",
+   "file": "audio/brauchen.mp3",
+   "ready": false
+  },
+  {
+   "id": "nehmen",
+   "text": "nehmen",
+   "file": "audio/nehmen.mp3",
+   "ready": false
+  },
+  {
+   "id": "essen",
+   "text": "essen",
+   "file": "audio/essen.mp3",
+   "ready": false
+  },
+  {
+   "id": "trinken",
+   "text": "trinken",
+   "file": "audio/trinken.mp3",
+   "ready": false
+  },
+  {
+   "id": "suchen",
+   "text": "suchen",
+   "file": "audio/suchen.mp3",
+   "ready": false
+  },
+  {
+   "id": "haben",
+   "text": "haben",
+   "file": "audio/haben.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-brauche-das-mehl-und-den-zucker",
+   "text": "Ich brauche das Mehl und den Zucker.",
+   "file": "audio/ich-brauche-das-mehl-und-den-zucker.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-kaufen-die-tomaten-und-die-gurken",
+   "text": "Wir kaufen die Tomaten und die Gurken.",
+   "file": "audio/wir-kaufen-die-tomaten-und-die-gurken.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-trinkt-einen-tee",
+   "text": "Er trinkt einen Tee.",
+   "file": "audio/er-trinkt-einen-tee.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-mag",
+   "text": "ich mag",
+   "file": "audio/ich-mag.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-magst",
+   "text": "du magst",
+   "file": "audio/du-magst.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-mag",
+   "text": "er mag",
+   "file": "audio/er-mag.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-moegen",
+   "text": "wir mögen",
+   "file": "audio/wir-moegen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ihr-moegt",
+   "text": "ihr mögt",
+   "file": "audio/ihr-moegt.mp3",
+   "ready": false
+  },
+  {
+   "id": "sie-moegen",
+   "text": "sie mögen",
+   "file": "audio/sie-moegen.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-moechte",
+   "text": "ich möchte",
+   "file": "audio/ich-moechte.mp3",
+   "ready": false
+  },
+  {
+   "id": "du-moechtest",
+   "text": "du möchtest",
+   "file": "audio/du-moechtest.mp3",
+   "ready": false
+  },
+  {
+   "id": "er-moechte",
+   "text": "er möchte",
+   "file": "audio/er-moechte.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-moechten",
+   "text": "wir möchten",
+   "file": "audio/wir-moechten.mp3",
+   "ready": false
+  },
+  {
+   "id": "ihr-moechtet",
+   "text": "ihr möchtet",
+   "file": "audio/ihr-moechtet.mp3",
+   "ready": false
+  },
+  {
+   "id": "sie-moechten",
+   "text": "sie möchten",
+   "file": "audio/sie-moechten.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-mag-kaffee",
+   "text": "Ich mag Kaffee.",
+   "file": "audio/ich-mag-kaffee.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-moechte-einen-kaffee-bitte",
+   "text": "Ich möchte einen Kaffee, bitte.",
+   "file": "audio/ich-moechte-einen-kaffee-bitte.mp3",
+   "ready": false
+  },
+  {
+   "id": "magst-du-fisch",
+   "text": "Magst du Fisch?",
+   "file": "audio/magst-du-fisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "moechten-sie-noch-etwas",
+   "text": "Möchten Sie noch etwas?",
+   "file": "audio/moechten-sie-noch-etwas.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-mag-keinen-fisch",
+   "text": "Ich mag keinen Fisch.",
+   "file": "audio/ich-mag-keinen-fisch.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-brauchen-das-mehl",
+   "text": "Wir brauchen das Mehl.",
+   "file": "audio/wir-brauchen-das-mehl.mp3",
+   "ready": false
+  },
+  {
+   "id": "heute-kaufe-ich-brot",
+   "text": "Heute kaufe ich Brot.",
+   "file": "audio/heute-kaufe-ich-brot.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-heute-brot",
+   "text": "Ich kaufe heute Brot.",
+   "file": "audio/ich-kaufe-heute-brot.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-abend-kochen-wir-zusammen",
+   "text": "Am Abend kochen wir zusammen.",
+   "file": "audio/am-abend-kochen-wir-zusammen.mp3",
+   "ready": false
+  },
+  {
+   "id": "was-brauchen-wir",
+   "text": "Was brauchen wir?",
+   "file": "audio/was-brauchen-wir.mp3",
+   "ready": false
+  },
+  {
+   "id": "wir-brauchen-mehl-eier-und-zucker",
+   "text": "Wir brauchen Mehl, Eier und Zucker.",
+   "file": "audio/wir-brauchen-mehl-eier-und-zucker.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-gehe-in-den-supermarkt",
+   "text": "Ich gehe in den Supermarkt.",
+   "file": "audio/ich-gehe-in-den-supermarkt.mp3",
+   "ready": false
+  },
+  {
+   "id": "guten-tag-was-brauchen-sie",
+   "text": "Guten Tag! Was brauchen Sie?",
+   "file": "audio/guten-tag-was-brauchen-sie.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-haette-gern-ein-kilo-tomaten",
+   "text": "Ich hätte gern ein Kilo Tomaten.",
+   "file": "audio/ich-haette-gern-ein-kilo-tomaten.mp3",
+   "ready": false
+  },
+  {
+   "id": "haben-sie-eier",
+   "text": "Haben Sie Eier?",
+   "file": "audio/haben-sie-eier.mp3",
+   "ready": false
+  },
+  {
+   "id": "ja-natuerlich",
+   "text": "Ja, natürlich.",
+   "file": "audio/ja-natuerlich.mp3",
+   "ready": false
+  },
+  {
+   "id": "nein-leider-nicht",
+   "text": "Nein, leider nicht.",
+   "file": "audio/nein-leider-nicht.mp3",
+   "ready": false
+  },
+  {
+   "id": "sonst-noch-etwas",
+   "text": "Sonst noch etwas?",
+   "file": "audio/sonst-noch-etwas.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-ist-alles-danke",
+   "text": "Das ist alles, danke.",
+   "file": "audio/das-ist-alles-danke.mp3",
+   "ready": false
+  },
+  {
+   "id": "was-kostet-das",
+   "text": "Was kostet das?",
+   "file": "audio/was-kostet-das.mp3",
+   "ready": false
+  },
+  {
+   "id": "das-macht-vier-euro-fuenfzig",
+   "text": "Das macht vier Euro fünfzig.",
+   "file": "audio/das-macht-vier-euro-fuenfzig.mp3",
+   "ready": false
+  },
+  {
+   "id": "zusammen-oder-getrennt",
+   "text": "Zusammen oder getrennt?",
+   "file": "audio/zusammen-oder-getrennt.mp3",
+   "ready": false
+  },
+  {
+   "id": "mit-karte-bitte",
+   "text": "Mit Karte, bitte.",
+   "file": "audio/mit-karte-bitte.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-aepfel",
+   "text": "die Äpfel",
+   "file": "audio/die-aepfel.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-staedte",
+   "text": "die Städte",
+   "file": "audio/die-staedte.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-gaeste",
+   "text": "die Gäste",
+   "file": "audio/die-gaeste.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-koeche",
+   "text": "die Köche",
+   "file": "audio/die-koeche.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-soehne",
+   "text": "die Söhne",
+   "file": "audio/die-soehne.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-toechter",
+   "text": "die Töchter",
+   "file": "audio/die-toechter.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-buecher",
+   "text": "die Bücher",
+   "file": "audio/die-buecher.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-huete",
+   "text": "die Hüte",
+   "file": "audio/die-huete.mp3",
+   "ready": false
+  },
+  {
+   "id": "die-kuechen",
+   "text": "die Küchen",
+   "file": "audio/die-kuechen.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-samstag-gehe-ich-in-den-supermarkt",
+   "text": "Am Samstag gehe ich in den Supermarkt.",
+   "file": "audio/am-samstag-gehe-ich-in-den-supermarkt.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-brauche-brot-milch-eier-und-kaese",
+   "text": "Ich brauche Brot, Milch, Eier und Käse.",
+   "file": "audio/ich-brauche-brot-milch-eier-und-kaese.mp3",
+   "ready": false
+  },
+  {
+   "id": "mehl-und-zucker-haben-wir-noch",
+   "text": "Mehl und Zucker haben wir noch.",
+   "file": "audio/mehl-und-zucker-haben-wir-noch.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-kaufe-einen-apfel-und-zwei-tomaten",
+   "text": "Ich kaufe einen Apfel und zwei Tomaten.",
+   "file": "audio/ich-kaufe-einen-apfel-und-zwei-tomaten.mp3",
+   "ready": false
+  },
+  {
+   "id": "der-kaese-kostet-vier-euro",
+   "text": "Der Käse kostet vier Euro.",
+   "file": "audio/der-kaese-kostet-vier-euro.mp3",
+   "ready": false
+  },
+  {
+   "id": "ich-moechte-auch-eine-flasche-wasser",
+   "text": "Ich möchte auch eine Flasche Wasser.",
+   "file": "audio/ich-moechte-auch-eine-flasche-wasser.mp3",
+   "ready": false
+  },
+  {
+   "id": "zusammen-oder-getrennt-zusammen-bitte",
+   "text": "Zusammen oder getrennt? – Zusammen, bitte.",
+   "file": "audio/zusammen-oder-getrennt-zusammen-bitte.mp3",
+   "ready": false
+  },
+  {
+   "id": "am-abend-kochen-wir-zusammen-und-essen-um-sieben-uhr",
+   "text": "Am Abend kochen wir zusammen und essen um sieben Uhr.",
+   "file": "audio/am-abend-kochen-wir-zusammen-und-essen-um-sieben-uhr.mp3",
+   "ready": false
+  },
+  {
+   "id": "moechten",
+   "text": "möchten",
+   "file": "audio/moechten.mp3",
+   "ready": false
   }
  ]
 }

@@ -17,7 +17,7 @@
       .then(function (m) {
         ready = m && m.ready === true;
         (m && m.clips ? m.clips : []).forEach(function (c) {
-          if (c && c.text && c.file) clips[c.text] = c.file;
+          if (c && c.text && c.file) clips[c.text] = { file: c.file, ok: c.ready !== false };
         });
       })
       .catch(function () { ready = false; });
@@ -53,7 +53,8 @@
     if (window.speechSynthesis) window.speechSynthesis.cancel();
     if (btn) btn.classList.add('playing');
     var done = function () { if (btn) btn.classList.remove('playing'); };
-    var file = ready ? clips[text] : null;
+    var entry = ready ? clips[text] : null;
+    var file = (entry && entry.ok !== false) ? entry.file : null;
     if (file) {
       try {
         if (audioEl) { audioEl.pause(); audioEl = null; }
