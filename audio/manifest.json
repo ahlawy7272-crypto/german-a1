@@ -1,0 +1,958 @@
+{
+ "ready": false,
+ "voice": "de-DE",
+ "note": "Put the recorded clip for each entry at its 'file' path, then set ready to true. Until then the page speaks with the browser German voice.",
+ "count": 190,
+ "clips": [
+  {
+   "id": "hallo",
+   "text": "Hallo",
+   "file": "audio/hallo.mp3"
+  },
+  {
+   "id": "guten-morgen",
+   "text": "Guten Morgen",
+   "file": "audio/guten-morgen.mp3"
+  },
+  {
+   "id": "guten-tag",
+   "text": "Guten Tag",
+   "file": "audio/guten-tag.mp3"
+  },
+  {
+   "id": "guten-abend",
+   "text": "Guten Abend",
+   "file": "audio/guten-abend.mp3"
+  },
+  {
+   "id": "gute-nacht",
+   "text": "Gute Nacht",
+   "file": "audio/gute-nacht.mp3"
+  },
+  {
+   "id": "tschues",
+   "text": "Tschüs",
+   "file": "audio/tschues.mp3"
+  },
+  {
+   "id": "auf-wiedersehen",
+   "text": "Auf Wiedersehen",
+   "file": "audio/auf-wiedersehen.mp3"
+  },
+  {
+   "id": "bis-bald",
+   "text": "Bis bald",
+   "file": "audio/bis-bald.mp3"
+  },
+  {
+   "id": "wie-geht-s",
+   "text": "Wie geht's?",
+   "file": "audio/wie-geht-s.mp3"
+  },
+  {
+   "id": "wie-geht-es-dir",
+   "text": "Wie geht es dir?",
+   "file": "audio/wie-geht-es-dir.mp3"
+  },
+  {
+   "id": "wie-geht-es-ihnen",
+   "text": "Wie geht es Ihnen?",
+   "file": "audio/wie-geht-es-ihnen.mp3"
+  },
+  {
+   "id": "danke-gut",
+   "text": "Danke, gut.",
+   "file": "audio/danke-gut.mp3"
+  },
+  {
+   "id": "es-geht",
+   "text": "Es geht.",
+   "file": "audio/es-geht.mp3"
+  },
+  {
+   "id": "nicht-so-gut",
+   "text": "Nicht so gut.",
+   "file": "audio/nicht-so-gut.mp3"
+  },
+  {
+   "id": "und-dir",
+   "text": "Und dir?",
+   "file": "audio/und-dir.mp3"
+  },
+  {
+   "id": "und-ihnen",
+   "text": "Und Ihnen?",
+   "file": "audio/und-ihnen.mp3"
+  },
+  {
+   "id": "hallo-wie-geht-s",
+   "text": "Hallo! Wie geht's?",
+   "file": "audio/hallo-wie-geht-s.mp3"
+  },
+  {
+   "id": "danke-gut-und-dir",
+   "text": "Danke, gut. Und dir?",
+   "file": "audio/danke-gut-und-dir.mp3"
+  },
+  {
+   "id": "es-geht-danke",
+   "text": "Es geht. Danke.",
+   "file": "audio/es-geht-danke.mp3"
+  },
+  {
+   "id": "wie-heisst-du",
+   "text": "Wie heißt du?",
+   "file": "audio/wie-heisst-du.mp3"
+  },
+  {
+   "id": "wie-heissen-sie",
+   "text": "Wie heißen Sie?",
+   "file": "audio/wie-heissen-sie.mp3"
+  },
+  {
+   "id": "woher-kommst-du",
+   "text": "Woher kommst du?",
+   "file": "audio/woher-kommst-du.mp3"
+  },
+  {
+   "id": "woher-kommen-sie",
+   "text": "Woher kommen Sie?",
+   "file": "audio/woher-kommen-sie.mp3"
+  },
+  {
+   "id": "ich-heisse-nour",
+   "text": "Ich heiße Nour.",
+   "file": "audio/ich-heisse-nour.mp3"
+  },
+  {
+   "id": "ich-bin-nour",
+   "text": "Ich bin Nour.",
+   "file": "audio/ich-bin-nour.mp3"
+  },
+  {
+   "id": "mein-name-ist-nour",
+   "text": "Mein Name ist Nour.",
+   "file": "audio/mein-name-ist-nour.mp3"
+  },
+  {
+   "id": "ich-komme-aus-aegypten",
+   "text": "Ich komme aus Ägypten.",
+   "file": "audio/ich-komme-aus-aegypten.mp3"
+  },
+  {
+   "id": "wo-wohnst-du",
+   "text": "Wo wohnst du?",
+   "file": "audio/wo-wohnst-du.mp3"
+  },
+  {
+   "id": "ich-wohne-in-kairo",
+   "text": "Ich wohne in Kairo.",
+   "file": "audio/ich-wohne-in-kairo.mp3"
+  },
+  {
+   "id": "welche-sprachen-sprichst-du",
+   "text": "Welche Sprachen sprichst du?",
+   "file": "audio/welche-sprachen-sprichst-du.mp3"
+  },
+  {
+   "id": "ich-spreche-arabisch",
+   "text": "Ich spreche Arabisch.",
+   "file": "audio/ich-spreche-arabisch.mp3"
+  },
+  {
+   "id": "ich-spreche-arabisch-und-ein-bisschen-deutsch",
+   "text": "Ich spreche Arabisch und ein bisschen Deutsch.",
+   "file": "audio/ich-spreche-arabisch-und-ein-bisschen-deutsch.mp3"
+  },
+  {
+   "id": "hallo-ich-heisse-nour-und-du",
+   "text": "Hallo! Ich heiße Nour. Und du?",
+   "file": "audio/hallo-ich-heisse-nour-und-du.mp3"
+  },
+  {
+   "id": "hallo-nour-ich-bin-sami",
+   "text": "Hallo Nour! Ich bin Sami.",
+   "file": "audio/hallo-nour-ich-bin-sami.mp3"
+  },
+  {
+   "id": "ich-komme-aus-aegypten-ich-wohne-in-kairo",
+   "text": "Ich komme aus Ägypten. Ich wohne in Kairo.",
+   "file": "audio/ich-komme-aus-aegypten-ich-wohne-in-kairo.mp3"
+  },
+  {
+   "id": "und-du-wo-wohnst-du",
+   "text": "Und du? Wo wohnst du?",
+   "file": "audio/und-du-wo-wohnst-du.mp3"
+  },
+  {
+   "id": "das-ist-anna",
+   "text": "Das ist Anna.",
+   "file": "audio/das-ist-anna.mp3"
+  },
+  {
+   "id": "sie-kommt-aus-der-schweiz",
+   "text": "Sie kommt aus der Schweiz.",
+   "file": "audio/sie-kommt-aus-der-schweiz.mp3"
+  },
+  {
+   "id": "er-wohnt-in-berlin",
+   "text": "Er wohnt in Berlin.",
+   "file": "audio/er-wohnt-in-berlin.mp3"
+  },
+  {
+   "id": "das-ist-herr-mueller",
+   "text": "Das ist Herr Müller.",
+   "file": "audio/das-ist-herr-mueller.mp3"
+  },
+  {
+   "id": "er-kommt-aus-deutschland",
+   "text": "Er kommt aus Deutschland.",
+   "file": "audio/er-kommt-aus-deutschland.mp3"
+  },
+  {
+   "id": "ich",
+   "text": "ich",
+   "file": "audio/ich.mp3"
+  },
+  {
+   "id": "du",
+   "text": "du",
+   "file": "audio/du.mp3"
+  },
+  {
+   "id": "er",
+   "text": "er",
+   "file": "audio/er.mp3"
+  },
+  {
+   "id": "sie",
+   "text": "sie",
+   "file": "audio/sie.mp3"
+  },
+  {
+   "id": "es",
+   "text": "es",
+   "file": "audio/es.mp3"
+  },
+  {
+   "id": "wir",
+   "text": "wir",
+   "file": "audio/wir.mp3"
+  },
+  {
+   "id": "ihr",
+   "text": "ihr",
+   "file": "audio/ihr.mp3"
+  },
+  {
+   "id": "sie-2",
+   "text": "Sie",
+   "file": "audio/sie-2.mp3"
+  },
+  {
+   "id": "a",
+   "text": "A",
+   "file": "audio/a.mp3"
+  },
+  {
+   "id": "b",
+   "text": "B",
+   "file": "audio/b.mp3"
+  },
+  {
+   "id": "c",
+   "text": "C",
+   "file": "audio/c.mp3"
+  },
+  {
+   "id": "d",
+   "text": "D",
+   "file": "audio/d.mp3"
+  },
+  {
+   "id": "e",
+   "text": "E",
+   "file": "audio/e.mp3"
+  },
+  {
+   "id": "f",
+   "text": "F",
+   "file": "audio/f.mp3"
+  },
+  {
+   "id": "g",
+   "text": "G",
+   "file": "audio/g.mp3"
+  },
+  {
+   "id": "h",
+   "text": "H",
+   "file": "audio/h.mp3"
+  },
+  {
+   "id": "i",
+   "text": "I",
+   "file": "audio/i.mp3"
+  },
+  {
+   "id": "j",
+   "text": "J",
+   "file": "audio/j.mp3"
+  },
+  {
+   "id": "k",
+   "text": "K",
+   "file": "audio/k.mp3"
+  },
+  {
+   "id": "l",
+   "text": "L",
+   "file": "audio/l.mp3"
+  },
+  {
+   "id": "m",
+   "text": "M",
+   "file": "audio/m.mp3"
+  },
+  {
+   "id": "n",
+   "text": "N",
+   "file": "audio/n.mp3"
+  },
+  {
+   "id": "o",
+   "text": "O",
+   "file": "audio/o.mp3"
+  },
+  {
+   "id": "p",
+   "text": "P",
+   "file": "audio/p.mp3"
+  },
+  {
+   "id": "q",
+   "text": "Q",
+   "file": "audio/q.mp3"
+  },
+  {
+   "id": "r",
+   "text": "R",
+   "file": "audio/r.mp3"
+  },
+  {
+   "id": "s",
+   "text": "S",
+   "file": "audio/s.mp3"
+  },
+  {
+   "id": "t",
+   "text": "T",
+   "file": "audio/t.mp3"
+  },
+  {
+   "id": "u",
+   "text": "U",
+   "file": "audio/u.mp3"
+  },
+  {
+   "id": "v",
+   "text": "V",
+   "file": "audio/v.mp3"
+  },
+  {
+   "id": "w",
+   "text": "W",
+   "file": "audio/w.mp3"
+  },
+  {
+   "id": "x",
+   "text": "X",
+   "file": "audio/x.mp3"
+  },
+  {
+   "id": "y",
+   "text": "Y",
+   "file": "audio/y.mp3"
+  },
+  {
+   "id": "z",
+   "text": "Z",
+   "file": "audio/z.mp3"
+  },
+  {
+   "id": "ae",
+   "text": "Ä",
+   "file": "audio/ae.mp3"
+  },
+  {
+   "id": "oe",
+   "text": "Ö",
+   "file": "audio/oe.mp3"
+  },
+  {
+   "id": "ue",
+   "text": "Ü",
+   "file": "audio/ue.mp3"
+  },
+  {
+   "id": "eszett",
+   "text": "Eszett",
+   "file": "audio/eszett.mp3"
+  },
+  {
+   "id": "nicht",
+   "text": "nicht",
+   "file": "audio/nicht.mp3"
+  },
+  {
+   "id": "sprechen",
+   "text": "sprechen",
+   "file": "audio/sprechen.mp3"
+  },
+  {
+   "id": "buch",
+   "text": "Buch",
+   "file": "audio/buch.mp3"
+  },
+  {
+   "id": "nacht",
+   "text": "Nacht",
+   "file": "audio/nacht.mp3"
+  },
+  {
+   "id": "noch",
+   "text": "noch",
+   "file": "audio/noch.mp3"
+  },
+  {
+   "id": "ein",
+   "text": "ein",
+   "file": "audio/ein.mp3"
+  },
+  {
+   "id": "heisst",
+   "text": "heißt",
+   "file": "audio/heisst.mp3"
+  },
+  {
+   "id": "zwei",
+   "text": "zwei",
+   "file": "audio/zwei.mp3"
+  },
+  {
+   "id": "wie",
+   "text": "wie",
+   "file": "audio/wie.mp3"
+  },
+  {
+   "id": "vier",
+   "text": "vier",
+   "file": "audio/vier.mp3"
+  },
+  {
+   "id": "schule",
+   "text": "Schule",
+   "file": "audio/schule.mp3"
+  },
+  {
+   "id": "fisch",
+   "text": "Fisch",
+   "file": "audio/fisch.mp3"
+  },
+  {
+   "id": "wo",
+   "text": "wo",
+   "file": "audio/wo.mp3"
+  },
+  {
+   "id": "wohnen",
+   "text": "wohnen",
+   "file": "audio/wohnen.mp3"
+  },
+  {
+   "id": "vater",
+   "text": "Vater",
+   "file": "audio/vater.mp3"
+  },
+  {
+   "id": "von",
+   "text": "von",
+   "file": "audio/von.mp3"
+  },
+  {
+   "id": "zehn",
+   "text": "zehn",
+   "file": "audio/zehn.mp3"
+  },
+  {
+   "id": "zug",
+   "text": "Zug",
+   "file": "audio/zug.mp3"
+  },
+  {
+   "id": "spaet",
+   "text": "spät",
+   "file": "audio/spaet.mp3"
+  },
+  {
+   "id": "sport",
+   "text": "Sport",
+   "file": "audio/sport.mp3"
+  },
+  {
+   "id": "stadt",
+   "text": "Stadt",
+   "file": "audio/stadt.mp3"
+  },
+  {
+   "id": "stehen",
+   "text": "stehen",
+   "file": "audio/stehen.mp3"
+  },
+  {
+   "id": "stunde",
+   "text": "Stunde",
+   "file": "audio/stunde.mp3"
+  },
+  {
+   "id": "maedchen",
+   "text": "Mädchen",
+   "file": "audio/maedchen.mp3"
+  },
+  {
+   "id": "kaese",
+   "text": "Käse",
+   "file": "audio/kaese.mp3"
+  },
+  {
+   "id": "schoen",
+   "text": "schön",
+   "file": "audio/schoen.mp3"
+  },
+  {
+   "id": "hoeren",
+   "text": "hören",
+   "file": "audio/hoeren.mp3"
+  },
+  {
+   "id": "koeln",
+   "text": "Köln",
+   "file": "audio/koeln.mp3"
+  },
+  {
+   "id": "muede",
+   "text": "müde",
+   "file": "audio/muede.mp3"
+  },
+  {
+   "id": "fuenf",
+   "text": "fünf",
+   "file": "audio/fuenf.mp3"
+  },
+  {
+   "id": "tuer",
+   "text": "Tür",
+   "file": "audio/tuer.mp3"
+  },
+  {
+   "id": "strasse",
+   "text": "Straße",
+   "file": "audio/strasse.mp3"
+  },
+  {
+   "id": "heissen",
+   "text": "heißen",
+   "file": "audio/heissen.mp3"
+  },
+  {
+   "id": "gross",
+   "text": "groß",
+   "file": "audio/gross.mp3"
+  },
+  {
+   "id": "rot",
+   "text": "rot",
+   "file": "audio/rot.mp3"
+  },
+  {
+   "id": "hier",
+   "text": "hier",
+   "file": "audio/hier.mp3"
+  },
+  {
+   "id": "arbeit",
+   "text": "Arbeit",
+   "file": "audio/arbeit.mp3"
+  },
+  {
+   "id": "lehrerin",
+   "text": "Lehrerin",
+   "file": "audio/lehrerin.mp3"
+  },
+  {
+   "id": "entschuldigung",
+   "text": "Entschuldigung",
+   "file": "audio/entschuldigung.mp3"
+  },
+  {
+   "id": "null",
+   "text": "null",
+   "file": "audio/null.mp3"
+  },
+  {
+   "id": "eins",
+   "text": "eins",
+   "file": "audio/eins.mp3"
+  },
+  {
+   "id": "drei",
+   "text": "drei",
+   "file": "audio/drei.mp3"
+  },
+  {
+   "id": "sechs",
+   "text": "sechs",
+   "file": "audio/sechs.mp3"
+  },
+  {
+   "id": "sieben",
+   "text": "sieben",
+   "file": "audio/sieben.mp3"
+  },
+  {
+   "id": "acht",
+   "text": "acht",
+   "file": "audio/acht.mp3"
+  },
+  {
+   "id": "neun",
+   "text": "neun",
+   "file": "audio/neun.mp3"
+  },
+  {
+   "id": "elf",
+   "text": "elf",
+   "file": "audio/elf.mp3"
+  },
+  {
+   "id": "zwoelf",
+   "text": "zwölf",
+   "file": "audio/zwoelf.mp3"
+  },
+  {
+   "id": "dreizehn",
+   "text": "dreizehn",
+   "file": "audio/dreizehn.mp3"
+  },
+  {
+   "id": "vierzehn",
+   "text": "vierzehn",
+   "file": "audio/vierzehn.mp3"
+  },
+  {
+   "id": "fuenfzehn",
+   "text": "fünfzehn",
+   "file": "audio/fuenfzehn.mp3"
+  },
+  {
+   "id": "sechzehn",
+   "text": "sechzehn",
+   "file": "audio/sechzehn.mp3"
+  },
+  {
+   "id": "siebzehn",
+   "text": "siebzehn",
+   "file": "audio/siebzehn.mp3"
+  },
+  {
+   "id": "achtzehn",
+   "text": "achtzehn",
+   "file": "audio/achtzehn.mp3"
+  },
+  {
+   "id": "neunzehn",
+   "text": "neunzehn",
+   "file": "audio/neunzehn.mp3"
+  },
+  {
+   "id": "zwanzig",
+   "text": "zwanzig",
+   "file": "audio/zwanzig.mp3"
+  },
+  {
+   "id": "anna-kommt-aus-der-schweiz",
+   "text": "Anna kommt aus der Schweiz.",
+   "file": "audio/anna-kommt-aus-der-schweiz.mp3"
+  },
+  {
+   "id": "ich-heisse",
+   "text": "ich heiße",
+   "file": "audio/ich-heisse.mp3"
+  },
+  {
+   "id": "du-heisst",
+   "text": "du heißt",
+   "file": "audio/du-heisst.mp3"
+  },
+  {
+   "id": "er-heisst",
+   "text": "er heißt",
+   "file": "audio/er-heisst.mp3"
+  },
+  {
+   "id": "wir-heissen",
+   "text": "wir heißen",
+   "file": "audio/wir-heissen.mp3"
+  },
+  {
+   "id": "ihr-heisst",
+   "text": "ihr heißt",
+   "file": "audio/ihr-heisst.mp3"
+  },
+  {
+   "id": "sie-heissen",
+   "text": "sie heißen",
+   "file": "audio/sie-heissen.mp3"
+  },
+  {
+   "id": "ich-komme",
+   "text": "ich komme",
+   "file": "audio/ich-komme.mp3"
+  },
+  {
+   "id": "du-kommst",
+   "text": "du kommst",
+   "file": "audio/du-kommst.mp3"
+  },
+  {
+   "id": "er-kommt",
+   "text": "er kommt",
+   "file": "audio/er-kommt.mp3"
+  },
+  {
+   "id": "wir-kommen",
+   "text": "wir kommen",
+   "file": "audio/wir-kommen.mp3"
+  },
+  {
+   "id": "ihr-kommt",
+   "text": "ihr kommt",
+   "file": "audio/ihr-kommt.mp3"
+  },
+  {
+   "id": "sie-kommen",
+   "text": "sie kommen",
+   "file": "audio/sie-kommen.mp3"
+  },
+  {
+   "id": "ich-wohne",
+   "text": "ich wohne",
+   "file": "audio/ich-wohne.mp3"
+  },
+  {
+   "id": "du-wohnst",
+   "text": "du wohnst",
+   "file": "audio/du-wohnst.mp3"
+  },
+  {
+   "id": "er-wohnt",
+   "text": "er wohnt",
+   "file": "audio/er-wohnt.mp3"
+  },
+  {
+   "id": "wir-wohnen",
+   "text": "wir wohnen",
+   "file": "audio/wir-wohnen.mp3"
+  },
+  {
+   "id": "ihr-wohnt",
+   "text": "ihr wohnt",
+   "file": "audio/ihr-wohnt.mp3"
+  },
+  {
+   "id": "sie-wohnen",
+   "text": "sie wohnen",
+   "file": "audio/sie-wohnen.mp3"
+  },
+  {
+   "id": "ich-spreche",
+   "text": "ich spreche",
+   "file": "audio/ich-spreche.mp3"
+  },
+  {
+   "id": "du-sprichst",
+   "text": "du sprichst",
+   "file": "audio/du-sprichst.mp3"
+  },
+  {
+   "id": "er-spricht",
+   "text": "er spricht",
+   "file": "audio/er-spricht.mp3"
+  },
+  {
+   "id": "wir-sprechen",
+   "text": "wir sprechen",
+   "file": "audio/wir-sprechen.mp3"
+  },
+  {
+   "id": "ihr-sprecht",
+   "text": "ihr sprecht",
+   "file": "audio/ihr-sprecht.mp3"
+  },
+  {
+   "id": "sie-sprechen",
+   "text": "sie sprechen",
+   "file": "audio/sie-sprechen.mp3"
+  },
+  {
+   "id": "ich-bin",
+   "text": "ich bin",
+   "file": "audio/ich-bin.mp3"
+  },
+  {
+   "id": "du-bist",
+   "text": "du bist",
+   "file": "audio/du-bist.mp3"
+  },
+  {
+   "id": "er-ist",
+   "text": "er ist",
+   "file": "audio/er-ist.mp3"
+  },
+  {
+   "id": "wir-sind",
+   "text": "wir sind",
+   "file": "audio/wir-sind.mp3"
+  },
+  {
+   "id": "ihr-seid",
+   "text": "ihr seid",
+   "file": "audio/ihr-seid.mp3"
+  },
+  {
+   "id": "sie-sind",
+   "text": "sie sind",
+   "file": "audio/sie-sind.mp3"
+  },
+  {
+   "id": "deutschland",
+   "text": "Deutschland",
+   "file": "audio/deutschland.mp3"
+  },
+  {
+   "id": "aegypten",
+   "text": "Ägypten",
+   "file": "audio/aegypten.mp3"
+  },
+  {
+   "id": "oesterreich",
+   "text": "Österreich",
+   "file": "audio/oesterreich.mp3"
+  },
+  {
+   "id": "frankreich",
+   "text": "Frankreich",
+   "file": "audio/frankreich.mp3"
+  },
+  {
+   "id": "italien",
+   "text": "Italien",
+   "file": "audio/italien.mp3"
+  },
+  {
+   "id": "spanien",
+   "text": "Spanien",
+   "file": "audio/spanien.mp3"
+  },
+  {
+   "id": "england",
+   "text": "England",
+   "file": "audio/england.mp3"
+  },
+  {
+   "id": "marokko",
+   "text": "Marokko",
+   "file": "audio/marokko.mp3"
+  },
+  {
+   "id": "tunesien",
+   "text": "Tunesien",
+   "file": "audio/tunesien.mp3"
+  },
+  {
+   "id": "syrien",
+   "text": "Syrien",
+   "file": "audio/syrien.mp3"
+  },
+  {
+   "id": "ich-komme-aus-der-schweiz",
+   "text": "Ich komme aus der Schweiz.",
+   "file": "audio/ich-komme-aus-der-schweiz.mp3"
+  },
+  {
+   "id": "ich-komme-aus-der-tuerkei",
+   "text": "Ich komme aus der Türkei.",
+   "file": "audio/ich-komme-aus-der-tuerkei.mp3"
+  },
+  {
+   "id": "ich-komme-aus-den-usa",
+   "text": "Ich komme aus den USA.",
+   "file": "audio/ich-komme-aus-den-usa.mp3"
+  },
+  {
+   "id": "ich-wohne-in-der-schweiz",
+   "text": "Ich wohne in der Schweiz.",
+   "file": "audio/ich-wohne-in-der-schweiz.mp3"
+  },
+  {
+   "id": "ich-wohne-in-den-usa",
+   "text": "Ich wohne in den USA.",
+   "file": "audio/ich-wohne-in-den-usa.mp3"
+  },
+  {
+   "id": "hallo-ich-heisse-nour",
+   "text": "Hallo! Ich heiße Nour.",
+   "file": "audio/hallo-ich-heisse-nour.mp3"
+  },
+  {
+   "id": "ich-komme-aus-aegypten-und-wohne-in-kairo",
+   "text": "Ich komme aus Ägypten und wohne in Kairo.",
+   "file": "audio/ich-komme-aus-aegypten-und-wohne-in-kairo.mp3"
+  },
+  {
+   "id": "ich-bin-krankenschwester",
+   "text": "Ich bin Krankenschwester.",
+   "file": "audio/ich-bin-krankenschwester.mp3"
+  },
+  {
+   "id": "meine-freundin-heisst-lena",
+   "text": "Meine Freundin heißt Lena.",
+   "file": "audio/meine-freundin-heisst-lena.mp3"
+  },
+  {
+   "id": "sie-kommt-aus-der-schweiz-und-wohnt-in-berlin",
+   "text": "Sie kommt aus der Schweiz und wohnt in Berlin.",
+   "file": "audio/sie-kommt-aus-der-schweiz-und-wohnt-in-berlin.mp3"
+  },
+  {
+   "id": "wir-lernen-deutsch",
+   "text": "Wir lernen Deutsch.",
+   "file": "audio/wir-lernen-deutsch.mp3"
+  },
+  {
+   "id": "tschues-bis-bald",
+   "text": "Tschüs! Bis bald!",
+   "file": "audio/tschues-bis-bald.mp3"
+  },
+  {
+   "id": "kommen-aus",
+   "text": "kommen aus",
+   "file": "audio/kommen-aus.mp3"
+  },
+  {
+   "id": "wohnen-in",
+   "text": "wohnen in",
+   "file": "audio/wohnen-in.mp3"
+  }
+ ]
+}
