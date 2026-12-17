@@ -1,5 +1,5 @@
 {
- "ready": false,
+ "ready": true,
  "voice": "de-DE",
  "note": "Put the recorded clip for each entry at its 'file' path, then set ready to true. Until then the page speaks with the browser German voice.",
  "count": 190,
